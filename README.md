@@ -44,6 +44,7 @@ Buildings represent the largest share of greenhouse gas emissions across the dat
 - Jupyter Notebook  
 
 ## Project Structure
+```
 video-game-data-cleaning/
 │
 ├── data/
@@ -59,6 +60,7 @@ video-game-data-cleaning/
 │
 ├── README.md
 └── requirements.txt
+```
 
 
 ## Summary
