@@ -1,0 +1,51 @@
+fiscal_year,sector,emissions_tco2e
+2005,Buildings,6242.0
+2005,Vehicles,3697.0
+2006,Buildings,5276.0
+2006,Vehicles,3637.0
+2007,Buildings,4550.0
+2007,Vehicles,4563.0
+2008,Buildings,5435.0
+2008,Vehicles,7183.0
+2009,Buildings,6075.0
+2009,Street Lights,962.0
+2009,Vehicles,7137.0
+2010,Buildings,4550.0
+2010,Street Lights,915.0
+2010,Vehicles,5982.0
+2011,Buildings,4392.0
+2011,Street Lights,861.0
+2011,Vehicles,5779.0
+2012,Buildings,6059.0
+2012,Street Lights,772.0
+2012,Unknown,4.0
+2012,Vehicles,5240.0
+2013,Buildings,4041.0
+2013,Street Lights,732.0
+2013,Vehicles,5113.0
+2014,Buildings,3436.0
+2014,Street Lights,973.0
+2014,Vehicles,5756.0
+2015,Buildings,4091.0
+2015,Street Lights,923.0
+2015,Vehicles,6205.0
+2016,Buildings,4114.0
+2016,Street Lights,839.0
+2016,Unknown,2.0
+2016,Vehicles,7916.0
+2017,Buildings,71911.0
+2017,Street Lights,12793.0
+2017,Unknown,2.0
+2017,Vehicles,25796.0
+2018,Buildings,73191.0
+2018,Street Lights,13010.0
+2018,Unknown,2.0
+2018,Vehicles,24047.0
+2019,Buildings,72446.11085
+2019,Street Lights,12849.0
+2019,Vehicles,23109.0
+2020,Buildings,6227.89
+2020,Vehicles,9118.0
+2021,Buildings,7312.49
+2021,Unknown,0.0
+2021,Vehicles,4686.42
